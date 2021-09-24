@@ -76,15 +76,16 @@ Definição do processo de negócio
 granularidade
 
 O modelo dimensional é composto por tabelas de entrada de receita
- 
+![Modelo dimensional](https://drive.google.com/drive/folders/1IoBN7844FCOS3Il7xlhdgkKCniq2Wly3) 
 
 Data discovery
  
+![Modelo data discovery](https://drive.google.com/drive/folders/1IoBN7844FCOS3Il7xlhdgkKCniq2Wly3)
 
 A arquitetura do projeto receberá múltiplas entradas, desde dados da plataforma ecommerce, passando por dados da mídia social Instagram da marca, dados corporativos como informações de produtos e especificações, até geolocalização oriunda dos dados de vendas dos PDVS (Pontos de Venda) onde a empresa é proprietária ou tem algum tipo de parceria com lojas locais.
 Esses dados serão armazenados no banco de dados da empresa MySQL em tabelas fato e dimensão. Posteriormente esses mesmos dados serão carregados no Power Query para carregamento e transformação onde em um momento subsequente será carregado no self-service BI para desenvolvimento e manipulação dos dados, transformando os mesmos em informação que dará origem aos painéis de dashboards (Operacionais, Gerenciais e Executivos)
 
- 
+ ![Arquitetura](https://drive.google.com/drive/folders/1IoBN7844FCOS3Il7xlhdgkKCniq2Wly3)
 Figura 1 - Arquitetura dos dados
 
 2.2. Fatos e Dimensões
