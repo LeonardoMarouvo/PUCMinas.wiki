@@ -85,7 +85,7 @@ Data discovery
 A arquitetura do projeto receberá múltiplas entradas, desde dados da plataforma ecommerce, passando por dados da mídia social Instagram da marca, dados corporativos como informações de produtos e especificações, até geolocalização oriunda dos dados de vendas dos PDVS (Pontos de Venda) onde a empresa é proprietária ou tem algum tipo de parceria com lojas locais.
 Esses dados serão armazenados no banco de dados da empresa MySQL em tabelas fato e dimensão. Posteriormente esses mesmos dados serão carregados no Power Query para carregamento e transformação onde em um momento subsequente será carregado no self-service BI para desenvolvimento e manipulação dos dados, transformando os mesmos em informação que dará origem aos painéis de dashboards (Operacionais, Gerenciais e Executivos)
 
- ![Arquitetura](https://drive.google.com/drive/folders/1IoBN7844FCOS3Il7xlhdgkKCniq2Wly3)
+![Arquitetura](https://drive.google.com/file/d/1Upjuq09IV5_iQjfftsLyG0ylvquHq9cy/view?usp=sharing)
 Figura 1 - Arquitetura dos dados
 
 2.2. Fatos e Dimensões
